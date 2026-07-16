@@ -1,3 +1,1 @@
-floor,1750
-rice,100
-abinada,3
+1,1

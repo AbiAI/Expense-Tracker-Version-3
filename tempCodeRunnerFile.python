@@ -1,5 +1,0 @@
-line = "Fairy,Abinadab\n"
-print(line)
-print(line.strip())
-print(line.split())
-print(line.strip().split())

@@ -15,7 +15,6 @@ def remove(expenses):
     if not expenses:
         print("No expense to remove.")
         return
-    found = False
     show(expenses)
     try:
         ItemIndexToDelete= int(input("Enter Expense number you want to remove: "))
@@ -26,10 +25,7 @@ def remove(expenses):
             if i+1 == ItemIndexToDelete:
                 expenses.pop(i)
                 print("Expense remove successfully.")
-                found = True
                 break
-        if not found:
-            print("Expense not found.")
     except ValueError:
         print("Enter Valid expense number.")
 def show(expenses):
@@ -77,6 +73,7 @@ def edit(expenses):
                     expense["name"] = newName
                     expense["amount"] = newAmt
                     print("Expense updated successfully.")
+                    break
                 except ValueError:
                     print("Enter correct Amount.")
     except ValueError:

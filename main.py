@@ -1,10 +1,11 @@
+# version-3: main.py
 # import the file
 import expense as e
 import storage as s
 expenses = s.load()    # read expense.txt and put its data in expenses.
 while True:
     print("__"*20)
-    print("Main Menu")
+    print("Main Menu--V3")
     print("="*20)
     print("1, Add Expense.")
     print("2, Remove Expense.")
